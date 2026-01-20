@@ -1,0 +1,10 @@
+TIENDA DE ROPA
+Factura N°: 1
+Fecha: Sat Jan 17 18:00:45 PYST 2026
+--------------------------------
+LEVI'S x1 = Gs. 56000.0
+Puma x1 = Gs. 65000.0
+--------------------------------
+Subtotal: Gs. 121000.0
+IVA 10%: Gs. 12100.0
+TOTAL: Gs. 133100.0
